@@ -61,8 +61,3 @@ adopters:
   crosswalk: crosswalk/ryder-system.yml
   concepts:
   - load
-- provider: treadio
-  apis_io: https://apis.io/providers/treadio/
-  crosswalk: crosswalk/treadio.yml
-  concepts:
-  - load
